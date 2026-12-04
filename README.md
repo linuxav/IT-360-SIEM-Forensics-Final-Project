@@ -22,6 +22,7 @@ ThreatFlare searches the target file for any IP addresses, then utilizes the Abu
 * **Poetry** (optional, if using Poetry to manage dependencies)
 * An **AbuseIPDB API key**
 * A connection to the **ISU network** (required only for `-ai` mode)
+* ISU Sushi Server Account and API Key (required only for `-ai` mode)
 
 ## Installation & Setup
 
@@ -53,7 +54,7 @@ ThreatFlare searches the target file for any IP addresses, then utilizes the Abu
    ```
 
 ## Usage
-*(Note: `testfile.txt` is a sample input file included to verify the code is working—replace it with the path to your own log file.)*
+*(Note: `testfile.txt` is a sample input file included to verify the code is working, replace it with the path to your own log file.)*
 
 ### Running with Poetry
 * **Local mode:**
