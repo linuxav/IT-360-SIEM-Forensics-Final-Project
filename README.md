@@ -14,6 +14,8 @@ ThreatFlare searches the target file for any IP addresses, then utilizes the Abu
 ## Features
 * ThreatFlare reads the contents of the input file and stores them as a string, giving it compatibility with most file types. 
 * ThreatFlare includes both local and AI search modes, allowing it to be run even without a connection to the ISU network.
+* AbuseIPDB API is used to check IP addresses reputation and other information.
+* A report is saved to a file and printed into the terminal.
 
 ## Prerequisites
 * **Python 3.14** or higher
@@ -31,7 +33,7 @@ ThreatFlare searches the target file for any IP addresses, then utilizes the Abu
 
 2. Choose **one** of the following methods to install dependencies:
 
-### Option A: Using Poetry (Recommended)
+### Option A: Using Poetry
 1. Install the required packages without installing the root project package:
    ```bash
    poetry install --no-root
