@@ -1,7 +1,7 @@
 # ThreatFlare
 
 **ThreatFlare** acts as an automated warning signal for your infrastructure.
-Instead of keeping local server logs isolated, ThreatFlare reads raw log configurations (such as SSH auth logs or Nginx access records) extracts indicators of compromise (IoCs), and shoots a data "flare" directly to crowd-sourced security platforms.
+Instead of keeping local server logs isolated, ThreatFlare reads raw log configurations (such as SSH auth logs or Nginx access records), extracts indicators of compromise (IoCs), and shoots a data "flare" directly to crowd-sourced security platforms.
 
 ThreatFlare searches the target file for any IP addresses, then utilizes the AbuseIPDB API in order to scan for malicious hosts. It will then generate a report containing the information of every IP detected.
 
@@ -25,7 +25,7 @@ ThreatFlare searches the target file for any IP addresses, then utilizes the Abu
 
 1. Clone the repository and navigate to the project folder:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/linuxav/IT-360-SIEM-Forensics-Final-Project.git
    cd IT-360-SIEM-Forensics-Final-Project
    ```
 
@@ -51,23 +51,24 @@ ThreatFlare searches the target file for any IP addresses, then utilizes the Abu
    ```
 
 ## Usage
+*(Note: `testfile.txt` is a sample input file included to verify the code is working—replace it with the path to your own log file.)*
 
 ### Running with Poetry
 * **Local mode:**
   ```bash
-  poetry run python ThreatFlare.py testfile.txt -local
+  poetry run python threatflare/ThreatFlare.py testfile.txt -local
   ```
 * **AI mode** *(requires ISU network connection)*:
   ```bash
-  poetry run python ThreatFlare.py testfile.txt -ai
+  poetry run python threatflare/ThreatFlare.py testfile.txt -ai
   ```
 
 ### Running with Standard Python (venv activated)
 * **Local mode:**
   ```bash
-  python3 ThreatFlare.py testfile.txt -local
+  python3 threatflare/ThreatFlare.py testfile.txt -local
   ```
 * **AI mode** *(requires ISU network connection)*:
   ```bash
-  python3 ThreatFlare.py testfile.txt -ai
+  python3 threatflare/ThreatFlare.py testfile.txt -ai
   ```
