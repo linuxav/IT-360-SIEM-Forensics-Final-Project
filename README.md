@@ -5,11 +5,12 @@ Instead of keeping local server logs isolated, ThreatFlare reads raw log configu
 
 ## Technologies Used
 * Python
-* 
+* Sushi AI server
+* AbuseIPDB API
 
 ## Features
-* Thing 1
-* Thing 2
+* ThreatFlare reads the contents of the input file and stores them as a string, giving it compatibility with most file types. 
+* ThreatFlare includes both local and AI search modes, allowing it to be run even without a connection to the ISU network.
 
 ## Prerequisites
 List anything the user needs installed before running the project (e.g., Python 3.10+, Java 17).
@@ -29,7 +30,12 @@ List anything the user needs installed before running the project (e.g., Python 
    ```
 
 ## Usage
-Show how to run the application or provide a basic command example:
+To run ThreatFlare in local mode, use the following:
 ```bash
-python main.py
+python3 ThreatFlare.py testfile.txt -local
 ```
+To run ThreatFlare in AI mode, use the following:
+```bash
+python3 ThreatFlare.py testfile.txt -ai
+```
+AI mode requires a connection to the ISU network. If you do not have a connection, utilize local mode instead.
