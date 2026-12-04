@@ -3,6 +3,8 @@
 **ThreatFlare** acts as an automated warning signal for your infrastructure.
 Instead of keeping local server logs isolated, ThreatFlare reads raw log configurations—such as SSH auth logs or Nginx access records—extracts indicators of compromise (IoCs), and shoots a data "flare" directly to crowd-sourced security platforms.
 
+ThreatFlare searches the target file for any IP addresses, then utilizes the AbuseIPDB API in order to scan for malicious hosts. It will then generate a report containing the information of every IP detected.
+
 ## Technologies Used
 * Python
 * Sushi AI server
